@@ -8,7 +8,7 @@
 
 using namespace std;
 
-// Формула варіанта 8
+// Формула розрахунку
 double calculatePolynomial(double a)
 {
     return 0.0008 * pow(a, 4) - 0.017 * pow(a, 3) + 0.26 * pow(a, 2) - 0.9 * a + 2.4;
